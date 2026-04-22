@@ -1,0 +1,16 @@
+/build/
+/devel/
+/install/
+/log/
+/.catkin_tools/
+/.catkin_workspace
+
+.claude/
+.codex
+.vscode/
+
+*.bag
+*.db3
+*.pcd
+*.pyc
+__pycache__/

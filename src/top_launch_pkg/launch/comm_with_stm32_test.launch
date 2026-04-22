@@ -1,0 +1,4 @@
+<launch>
+    <include file="$(find cartographer_pkg)/launch/cartographer_basic.launch"/>
+    <node pkg="uart_to_stm32" type="uart_to_stm32_node" name="uart_to_stm32_node" output="screen"/>
+</launch>

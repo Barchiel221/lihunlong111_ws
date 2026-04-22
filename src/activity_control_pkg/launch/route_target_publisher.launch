@@ -1,0 +1,14 @@
+<launch>
+  <node pkg="activity_control_pkg" type="route_target_publisher_node" name="route_target_publisher" output="screen">
+    <param name="map_frame" value="map" />
+    <param name="laser_link_frame" value="laser_link" />
+    <param name="output_topic" value="/target_position" />
+    <param name="position_tolerance_cm" value="6.0" />
+    <param name="yaw_tolerance_deg" value="5.0" />
+    <param name="height_tolerance_cm" value="6.0" />
+    <param name="visual_align_pixel_threshold" value="100.0" />
+    <param name="visual_align_required_frames" value="3" />
+    <param name="visual_takeover_timeout_sec" value="5.0" />
+    <param name="fine_data_stale_timeout_sec" value="0.5" />
+  </node>
+</launch>
